@@ -1,0 +1,12 @@
+web3==5.31.1
+python-dotenv==1.0.0
+requests==2.28.2
+eth-account==0.5.9
+typing-extensions==4.5.0
+eth-abi==2.2.0
+eth-utils==1.10.0
+hexbytes==0.3.0
+parsimonious==0.8.1
+# Pin to older version that's compatible with Python 3.11
+# This version of parsimonious uses getfullargspec instead of getargspec
+parsimonious==0.8.1
